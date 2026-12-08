@@ -40,7 +40,7 @@ jobs:
         if: inputs.target != 'exe'
         with:
           distribution: temurin
-          java-version: ${{ inputs.target == 'jar' && '21' || '17' }}
+          java-version: ${{ inputs.target == 'jar' && '25' || '17' }}
 
       - name: Android SDK
         if: contains(inputs.target, 'apk') || inputs.target == 'aab'
